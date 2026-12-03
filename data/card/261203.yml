@@ -1,0 +1,226 @@
+about:
+  description: "⚓ A collection of high-performance JavaScript tools."
+  license: MIT
+  homepage: https://oxc.rs
+  head: 740adec
+  archived: false
+  latestVersion: "oxlint_v1.96.0"
+  latestRelease: "oxlint_v1.96.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-03T00:14:52Z
+timeline:
+  created: 2023-02-09
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-30
+  lastPrerelease: 
+popularity:
+  star: 23726
+  watcher: 89
+  fork: 1496
+  release: 312
+  contributor: 501
+  pullRequest: 24723
+  issue: 5357
+language:
+  Rust: 40819954
+  JavaScript: 6181798
+  TypeScript: 3593779
+  Just: 14657
+  Vue: 14129
+  Shell: 9877
+  HTML: 7832
+  Svelte: 3850
+  Astro: 1919
+  MDX: 840
+  CSS: 469
+  Dockerfile: 232
+  Go: 115
+  Ruby: 98
+  SCSS: 93
+  CoffeeScript: 45
+  Less: 26
+totalBytes: 50649713
+recent:
+  last30d:
+    since: 2026-11-03
+    release: 16
+    mergedPR: 1096
+    openPR: 264
+    closedIssue: 180
+    openIssue: 135
+    commit: 1344
+  last60d:
+    since: 2026-10-04
+    release: 29
+    mergedPR: 2043
+    openPR: 403
+    closedIssue: 314
+    openIssue: 212
+    commit: 2485
+  last90d:
+    since: 2026-09-04
+    release: 40
+    mergedPR: 2695
+    openPR: 471
+    closedIssue: 409
+    openIssue: 261
+    commit: 3114
+  last180d:
+    since: 2026-06-06
+    release: 67
+    mergedPR: 4893
+    openPR: 578
+    closedIssue: 820
+    openIssue: 396
+    commit: 5478
+  last360d:
+    since: 2025-12-08
+    release: 100
+    mergedPR: 9001
+    openPR: 596
+    closedIssue: 2001
+    openIssue: 636
+    commit: 10153
+  last720d:
+    since: 2024-12-13
+    release: 100
+    mergedPR: 15533
+    openPR: 598
+    closedIssue: 3283
+    openIssue: 713
+    commit: 15777
+total:
+  release: 312
+  mergedPR: 21300
+  openPR: 598
+  closedIssue: 4632
+  openIssue: 725
+  commit: 22988
+---
+path: /home/runner/.x-repo/github.com/oxc-project/oxc
+collectedAt: 2026-12-03T00:15:37Z
+loc:
+  Rust:
+    code: 918241
+    comments: 43317
+    blanks: 85740
+    files: 2607
+  JavaScript:
+    code: 187504
+    comments: 24250
+    blanks: 16582
+    files: 4696
+  TypeScript:
+    code: 88187
+    comments: 24597
+    blanks: 11605
+    files: 2109
+  Json:
+    code: 30177
+    comments: 0
+    blanks: 41
+    files: 820
+  Yaml:
+    code: 12606
+    comments: 121
+    blanks: 2658
+    files: 49
+  Toml:
+    code: 3726
+    comments: 418
+    blanks: 555
+    files: 110
+  Tsx:
+    code: 3034
+    comments: 535
+    blanks: 480
+    files: 282
+  Jsx:
+    code: 2811
+    comments: 303
+    blanks: 320
+    files: 173
+  Sass:
+    code: 1227
+    comments: 384
+    blanks: 65
+    files: 67
+  Css:
+    code: 904
+    comments: 210
+    blanks: 49
+    files: 83
+  Html:
+    code: 514
+    comments: 20
+    blanks: 2
+    files: 93
+  Less:
+    code: 476
+    comments: 87
+    blanks: 4
+    files: 32
+  Graphql:
+    code: 373
+    comments: 71
+    blanks: 47
+    files: 21
+  Vue:
+    code: 290
+    comments: 4
+    blanks: 21
+    files: 91
+  Sh:
+    code: 115
+    comments: 109
+    blanks: 62
+    files: 1
+  Svelte:
+    code: 86
+    comments: 0
+    blanks: 13
+    files: 22
+  Go:
+    code: 7
+    comments: 0
+    blanks: 2
+    files: 1
+  Ruby:
+    code: 7
+    comments: 0
+    blanks: 0
+    files: 2
+  Bitbake:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 3
+  Xml:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
+  CoffeeScript:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 192510
+    blanks: 47992
+    files: 1030
+  Text:
+    code: 0
+    comments: 102
+    blanks: 15
+    files: 8
+total:
+  code: 1263538
+  comments: 367193
+  blanks: 187485
+  files: 12303
+---
+
+---
