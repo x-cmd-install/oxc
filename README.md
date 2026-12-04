@@ -14,13 +14,13 @@ x install oxc
 
 ## Code insight
 
-Total: **1,250,298** lines of code across **10281** files in the top 5 languages.
+Total: **1,251,888** lines of code across **10297** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 918,241 | 43,317 | 85,740 | 2607 |
-| JavaScript | 187,504 | 24,250 | 16,582 | 4696 |
-| TypeScript | 88,187 | 24,597 | 11,605 | 2109 |
+| Rust | 919,742 | 43,774 | 86,061 | 2618 |
+| JavaScript | 187,514 | 24,280 | 16,587 | 4699 |
+| TypeScript | 88,246 | 24,601 | 11,610 | 2111 |
 | Json | 30,177 | 0 | 41 | 820 |
 | Yaml | 12,606 | 121 | 2,658 | 49 |
 
@@ -33,27 +33,27 @@ Total: **1,250,298** lines of code across **10281** files in the top 5 languages
 ## Release
 
 - **Latest**: `oxlint_v1.96.0` (2026-11-30)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 23,726 · **Forks**: 1,496 · **Open issues**: 5,357 · **Contributors**: 501
+- **Stars**: 23,746 · **Forks**: 1,500 · **Open issues**: 5,364 · **Contributors**: 501
 
 ## Totals (cumulative)
 
-- **Releases**: 312 · **Merged PRs**: 21300 · **Open PRs**: 598 · **Closed issues**: 4632 · **Open issues**: 725 · **Commits**: 22988
+- **Releases**: 312 · **Merged PRs**: 21357 · **Open PRs**: 578 · **Closed issues**: 4641 · **Open issues**: 723 · **Commits**: 23045
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 16 | 1096 | 264 | 180 | 135 | 1344 |
-| last60d | 2026-10-04 | 29 | 2043 | 403 | 314 | 212 | 2485 |
-| 90d | 2026-09-04 | 40 | 2695 | 471 | 409 | 261 | 3114 |
-| last180d | 2026-06-06 | 67 | 4893 | 578 | 820 | 396 | 5478 |
-| 360d | 2025-12-08 | 100 | 9001 | 596 | 2001 | 636 | 10153 |
-| last720d | 2024-12-13 | 100 | 15533 | 598 | 3283 | 713 | 15777 |
+| 30d | 2026-11-04 | 14 | 1123 | 250 | 176 | 137 | 1405 |
+| last60d | 2026-10-05 | 29 | 2075 | 383 | 314 | 214 | 2546 |
+| 90d | 2026-09-05 | 40 | 2742 | 452 | 411 | 262 | 3175 |
+| last180d | 2026-06-07 | 67 | 4905 | 558 | 820 | 395 | 5539 |
+| 360d | 2025-12-09 | 100 | 9022 | 576 | 1994 | 634 | 10214 |
+| last720d | 2024-12-14 | 100 | 15556 | 578 | 3289 | 711 | 15787 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for oxc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:16:03Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:07:47Z._
