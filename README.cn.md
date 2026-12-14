@@ -14,15 +14,15 @@ x install oxc
 
 ## 代码洞察
 
-合计: **1,266,512** 行代码（覆盖前 5 种语言、共 **10390** 个文件）。
+合计: **1,267,150** 行代码（覆盖前 5 种语言、共 **10394** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 936,170 | 45,481 | 87,113 | 2637 |
-| JavaScript | 183,864 | 24,314 | 14,800 | 4727 |
-| TypeScript | 89,774 | 24,764 | 11,736 | 2136 |
+| Rust | 936,482 | 45,523 | 87,103 | 2637 |
+| JavaScript | 183,620 | 24,359 | 14,799 | 4729 |
+| TypeScript | 89,777 | 24,741 | 11,737 | 2138 |
 | Json | 30,558 | 0 | 42 | 841 |
-| Yaml | 12,315 | 121 | 2,577 | 49 |
+| Yaml | 12,882 | 121 | 2,688 | 49 |
 
 ## 源代码
 
@@ -32,49 +32,49 @@ x install oxc
 
 ## 发布
 
-- **最新版本**: `oxlint_v1.97.0` (2026-12-07)
-- **最近提交**: 2026-12-13
+- **最新版本**: `oxlint_v1.98.0` (2026-12-14)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 23,911 · **Fork**: 1,522 · **开放 issue**: 5,432 · **贡献者**: 503
+- **Star**: 23,926 · **Fork**: 1,524 · **开放 issue**: 5,437 · **贡献者**: 503
 
 ## 累计统计
 
-- **发布数**: 315 · **已合并 PR**: 21711 · **开放 PR**: 582 · **已关闭 issue**: 4706 · **开放 issue**: 726 · **提交数**: 23399
+- **发布数**: 318 · **已合并 PR**: 21738 · **开放 PR**: 600 · **已关闭 issue**: 4709 · **开放 issue**: 728 · **提交数**: 23426
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 12 | 1099 | 213 | 118 | 107 | 1133 |
-| last60d | 2026-10-14 | 26 | 2230 | 361 | 316 | 209 | 2621 |
-| 90d | 2026-09-14 | 41 | 2872 | 457 | 427 | 272 | 3299 |
-| last180d | 2026-06-16 | 66 | 4953 | 561 | 836 | 383 | 5529 |
-| 360d | 2025-12-18 | 100 | 9075 | 581 | 1994 | 634 | 10138 |
-| last720d | 2024-12-23 | 100 | 15763 | 582 | 3335 | 713 | 15972 |
+| 30d | 2026-11-14 | 15 | 1067 | 224 | 119 | 108 | 1172 |
+| last60d | 2026-10-15 | 29 | 2216 | 375 | 313 | 207 | 2660 |
+| 90d | 2026-09-15 | 42 | 2875 | 474 | 428 | 272 | 3338 |
+| last180d | 2026-06-17 | 69 | 4945 | 578 | 834 | 385 | 5568 |
+| 360d | 2025-12-19 | 100 | 9056 | 599 | 1988 | 636 | 10177 |
+| last720d | 2024-12-24 | 100 | 15776 | 600 | 3335 | 715 | 15980 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [oxlint-aarch64-apple-darwin.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-aarch64-apple-darwin.tar.gz) | 5.9 MiB | `native/darwin/arm64` |
-| [oxlint-aarch64-pc-windows-msvc.zip](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-aarch64-pc-windows-msvc.zip) | 5.8 MiB | `native/win/arm64` |
-| [oxlint-aarch64-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-aarch64-unknown-linux-gnu.tar.gz) | 6.3 MiB | `native/linux/arm64/glibc` |
-| [oxlint-aarch64-unknown-linux-musl.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-aarch64-unknown-linux-musl.tar.gz) | 6.3 MiB | `native/linux/arm64/musl` |
-| [oxlint-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-armv7-unknown-linux-gnueabihf.tar.gz) | 6.1 MiB | `native/linux/arm/glibc` |
-| [oxlint-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-armv7-unknown-linux-musleabihf.tar.gz) | 6.1 MiB | `native/linux/arm/musl` |
-| [oxlint-i686-pc-windows-msvc.zip](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-i686-pc-windows-msvc.zip) | 5.9 MiB | `native/win/x64` |
-| [oxlint-powerpc64le-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-powerpc64le-unknown-linux-gnu.tar.gz) | 7.3 MiB | `native/unknown` |
-| [oxlint-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-riscv64gc-unknown-linux-gnu.tar.gz) | 6.8 MiB | `native/linux/riscv64/glibc` |
-| [oxlint-riscv64gc-unknown-linux-musl.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-riscv64gc-unknown-linux-musl.tar.gz) | 6.9 MiB | `native/linux/riscv64/musl` |
-| [oxlint-s390x-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-s390x-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/unknown` |
-| [oxlint-x86_64-apple-darwin.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-apple-darwin.tar.gz) | 6.5 MiB | `native/darwin/x64` |
-| [oxlint-x86_64-pc-windows-msvc.zip](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-pc-windows-msvc.zip) | 6.2 MiB | `native/win/x64` |
-| [oxlint-x86_64-unknown-freebsd.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-unknown-freebsd.tar.gz) | 6.7 MiB | `native/linux/x64` |
-| [oxlint-x86_64-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-unknown-linux-gnu.tar.gz) | 6.8 MiB | `native/linux/x64/glibc` |
-| [oxlint-x86_64-unknown-linux-musl.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-unknown-linux-musl.tar.gz) | 6.8 MiB | `native/linux/x64/musl` |
+| [oxlint-aarch64-apple-darwin.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-aarch64-apple-darwin.tar.gz) | 5.9 MiB | `native/darwin/arm64` |
+| [oxlint-aarch64-pc-windows-msvc.zip](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-aarch64-pc-windows-msvc.zip) | 5.8 MiB | `native/win/arm64` |
+| [oxlint-aarch64-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-aarch64-unknown-linux-gnu.tar.gz) | 6.3 MiB | `native/linux/arm64/glibc` |
+| [oxlint-aarch64-unknown-linux-musl.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-aarch64-unknown-linux-musl.tar.gz) | 6.3 MiB | `native/linux/arm64/musl` |
+| [oxlint-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-armv7-unknown-linux-gnueabihf.tar.gz) | 6.1 MiB | `native/linux/arm/glibc` |
+| [oxlint-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-armv7-unknown-linux-musleabihf.tar.gz) | 6.1 MiB | `native/linux/arm/musl` |
+| [oxlint-i686-pc-windows-msvc.zip](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-i686-pc-windows-msvc.zip) | 6.0 MiB | `native/win/x64` |
+| [oxlint-powerpc64le-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-powerpc64le-unknown-linux-gnu.tar.gz) | 7.4 MiB | `native/unknown` |
+| [oxlint-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-riscv64gc-unknown-linux-gnu.tar.gz) | 6.8 MiB | `native/linux/riscv64/glibc` |
+| [oxlint-riscv64gc-unknown-linux-musl.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-riscv64gc-unknown-linux-musl.tar.gz) | 6.9 MiB | `native/linux/riscv64/musl` |
+| [oxlint-s390x-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-s390x-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/unknown` |
+| [oxlint-x86_64-apple-darwin.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-apple-darwin.tar.gz) | 6.6 MiB | `native/darwin/x64` |
+| [oxlint-x86_64-pc-windows-msvc.zip](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-pc-windows-msvc.zip) | 6.2 MiB | `native/win/x64` |
+| [oxlint-x86_64-unknown-freebsd.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-unknown-freebsd.tar.gz) | 6.7 MiB | `native/linux/x64` |
+| [oxlint-x86_64-unknown-linux-gnu.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-unknown-linux-gnu.tar.gz) | 6.8 MiB | `native/linux/x64/glibc` |
+| [oxlint-x86_64-unknown-linux-musl.tar.gz](https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-unknown-linux-musl.tar.gz) | 6.9 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ oxc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T15:09:56Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:14:36Z._
