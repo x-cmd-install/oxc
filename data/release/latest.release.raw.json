@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6341428,
       "digest": "sha256:5ea3bf0f98759de4304e4e2b755a8a9dc841124e96464681c21782625ddb3435",
-      "download_count": 360,
+      "download_count": 595,
       "created_at": "2026-12-21T19:10:25Z",
       "updated_at": "2026-12-21T19:10:27Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6214071,
       "digest": "sha256:0b5a4af9756248f3d371eaa84e7fc723437c23a5aed3f18867e69478c08f6112",
-      "download_count": 35,
+      "download_count": 42,
       "created_at": "2026-12-21T19:10:25Z",
       "updated_at": "2026-12-21T19:10:27Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-aarch64-pc-windows-msvc.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6736516,
       "digest": "sha256:8549d144786c6efae1c18bfeb6d4bd09403b8274188db14b808cb123bb3ad103",
-      "download_count": 247,
+      "download_count": 661,
       "created_at": "2026-12-21T19:10:25Z",
       "updated_at": "2026-12-21T19:10:28Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6750285,
       "digest": "sha256:4e7c9fbd66b627adab7bcf86919e09806b47edc269d6328d2cd79405689803bf",
-      "download_count": 213,
+      "download_count": 296,
       "created_at": "2026-12-21T19:10:25Z",
       "updated_at": "2026-12-21T19:10:27Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6550351,
       "digest": "sha256:d9ea0404d6125c3373dc5e711002138f1b9a88cc3a12e5af1575ca07526cf890",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-21T19:10:25Z",
       "updated_at": "2026-12-21T19:10:27Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-armv7-unknown-linux-gnueabihf.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6566551,
       "digest": "sha256:7e1621d34e04f8b850277452b79b298b72405f1ccfe6de1c57212c35ef92e5ab",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-21T19:10:27Z",
       "updated_at": "2026-12-21T19:10:28Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-armv7-unknown-linux-musleabihf.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6339447,
       "digest": "sha256:7dd622dc63a6ca50578778345bb5ab3dfb3cf639799c1175ac131a48e82925c4",
-      "download_count": 47,
+      "download_count": 57,
       "created_at": "2026-12-21T19:10:27Z",
       "updated_at": "2026-12-21T19:10:28Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-i686-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7223551,
       "digest": "sha256:8dfee775153e89d7144eb56b73ee0a1deda0c14814b0fc66d9bb51143f122c72",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-21T19:10:27Z",
       "updated_at": "2026-12-21T19:10:28Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-riscv64gc-unknown-linux-gnu.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 6986192,
       "digest": "sha256:302b0444e95fd0b615d0fb5281dc5558e0e6afc6d193602cf7423d24d560e002",
-      "download_count": 46,
+      "download_count": 58,
       "created_at": "2026-12-21T19:10:28Z",
       "updated_at": "2026-12-21T19:10:30Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-x86_64-apple-darwin.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6626556,
       "digest": "sha256:e9f3e7cfce2f6c24231726549949a09cb0f8e9612c2e66e94d087da932fdc6ee",
-      "download_count": 271,
+      "download_count": 333,
       "created_at": "2026-12-21T19:10:28Z",
       "updated_at": "2026-12-21T19:10:30Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-x86_64-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 7174917,
       "digest": "sha256:c260449aad6adb63aeffa96e68a4dad0d29cad4b29798abbbbea38bb5db2ff51",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-21T19:10:28Z",
       "updated_at": "2026-12-21T19:10:29Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-x86_64-unknown-freebsd.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 7274622,
       "digest": "sha256:32fd71a9a1e134f194f773cb6fd7c606325aa949d99348a81c152ce0673c057b",
-      "download_count": 883,
+      "download_count": 2188,
       "created_at": "2026-12-21T19:10:29Z",
       "updated_at": "2026-12-21T19:10:30Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-x86_64-unknown-linux-gnu.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 7339034,
       "digest": "sha256:420cbad7bd54dd4842565ea9987ca87a8c990f5215d91cf69678d54aaafa730c",
-      "download_count": 311,
+      "download_count": 587,
       "created_at": "2026-12-21T19:10:30Z",
       "updated_at": "2026-12-21T19:10:31Z",
       "browser_download_url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.99.0/oxlint-x86_64-unknown-linux-musl.tar.gz"
